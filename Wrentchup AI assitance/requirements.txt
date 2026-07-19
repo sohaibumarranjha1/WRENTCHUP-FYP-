@@ -1,0 +1,17 @@
+# Wrentchup MiniLM Semantic Assistant
+# Install with: pip install -r requirements.txt
+
+Flask>=2.3.0
+Flask-CORS>=4.0.0
+numpy>=1.23.0
+requests>=2.31.0
+sentence-transformers>=5.0.0
+torch>=2.0.0
+transformers>=4.41.0
+
+# Optional: enable FAISS where supported by the platform
+# faiss-cpu>=1.8.0
+
+# Helpful for local development/testing
+python-dotenv>=1.0.0
+pytest>=7.4.0
